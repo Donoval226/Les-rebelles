@@ -1,0 +1,175 @@
+/* --- STYLE CLASSIQUE DOCUMENT --- */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #e6e6e6; /* Gris clair */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 60px;
+    border: 1px solid #999;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+    position: relative;
+    min-height: 1000px;
+}
+
+/* --- Navigation & Entête --- */
+nav {
+    border-bottom: 1px solid #003366;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+nav a {
+    color: #003366;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 20px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+h1, h2 {
+    color: #003366; /* Bleu Marine */
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+h1 { text-align: center; margin-bottom: 40px; }
+
+/* --- Bandeau Défilant --- */
+.marquee-classic {
+    background: #003366;
+    color: #ffffff;
+    padding: 8px 0;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* --- Formulaire Simple --- */
+.form-group { margin-bottom: 20px; }
+label { display: block; font-weight: bold; margin-bottom: 5px; }
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #333;
+    background: #f9f9f9;
+    box-sizing: border-box;
+}
+
+.btn-submit {
+    background: #003366;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* --- Photos Scintillantes --- */
+.photo-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.photo-item {
+    width: 150px;
+    height: 180px;
+    border: 2px solid #003366;
+    overflow: hidden;
+    position: relative;
+}
+
+.photo-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: brilliance 2.5s infinite alternate;
+}
+
+@keyframes brilliance {
+    0% { filter: brightness(1) contrast(1); box-shadow: 0 0 5px #fff; }
+    100% { filter: brightness(1.4) contrast(1.2); box-shadow: 0 0 25px rgba(0, 51, 102, 0.5); }
+}
+
+/* --- Tableau Stylisé --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 2px solid #333; /* Bordures bien visibles */
+}
+
+th {
+    background-color: #d9d9d9;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+}
+
+/* --- Bas de page à droite --- */
+.footer-tag {
+    position: absolute;
+    bottom: 20px;
+    right: 40px;
+    font-weight: bold;
+    color: #003366;
+    text-transform: uppercase;
+}
+/* --- Alignement horizontal des membres --- */
+.images {
+    display: flex;
+    flex-direction: row;      /* Aligne les images côte à côte */
+    flex-wrap: wrap;          /* Passe à la ligne si l'écran est petit */
+    gap: 20px;                /* Espace entre les photos */
+    justify-content: center;   /* Centre le groupe d'images */
+    margin: 30px 0;
+}
+
+/* --- Style des images avec effet Scintillant --- */
+.images img {
+    width: 140px;
+    height: 140px;
+    border-radius: 15px;      /* Coins arrondis */
+    object-fit: cover;        /* Ne déforme pas l'image */
+    border: 3px solid #1e88e5;
+    transition: transform 0.4s ease;
+    
+    /* Animation de brillance scintillante */
+    animation: scintille 2s infinite alternate ease-in-out;
+}
+
+/* --- Animation de la lumière --- */
+@keyframes scintille {
+    0% {
+        box-shadow: 0 0 5px rgba(30, 136, 229, 0.4);
+        filter: brightness(1);
+    }
+    100% {
+        box-shadow: 0 0 25px rgba(30, 136, 229, 0.9), 0 0 10px rgba(255, 255, 255, 0.6);
+        filter: brightness(1.3); /* L'image s'illumine */
+    }
+}
+
+/* Effet au survol (agrandissement et éclat) */
+.images img:hover {
+    transform: scale(1.15) rotate(2deg);
+    filter: brightness(1.5);
+    z-index: 10;
+    cursor: pointer;
+}
